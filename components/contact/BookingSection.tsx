@@ -6,7 +6,7 @@ export function BookingSection() {
     'inline-flex items-center justify-center w-full rounded-full bg-field text-pupil font-semibold py-3 px-6 hover:bg-iris-50 transition-colors duration-200'
 
   return (
-    <div className="bg-pupil rounded-sm p-8">
+    <div id="booking" className="bg-pupil rounded-sm p-8 scroll-mt-24">
       <h2 className="font-display text-2xl font-semibold text-field">{contactPage.bookingTitle}</h2>
       <p className="mt-3 text-haze leading-relaxed">{contactPage.bookingSubtitle}</p>
 

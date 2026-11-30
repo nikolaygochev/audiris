@@ -152,10 +152,41 @@ export const contactPage = {
 // ── CASE STUDIES ─────────────────────────────────────────────────────────────
 
 export const caseStudiesPage = {
-  title: 'Case Studies',
-  subtitle: 'Real results from real engagements — coming soon.',
-  body: 'We\'re documenting the results we\'ve delivered for our clients. Our first case studies will be published shortly. In the meantime, we\'re happy to discuss our experience and approach on a call.',
-  cta: { label: 'Tell us about your project', href: '/contact' },
+  eyebrow: 'Case studies',
+  title: 'Every case study starts with a problem.',
+  subtitle: 'Tell us yours.',
+  body: 'The best work we do begins with a frank description of what\'s going wrong or what you need to build. Share it with us, rough edges and all. We\'ll come back with honest questions and a clear view of how we\'d approach it.',
+  primaryCta:   { label: 'Share your problem',     href: '/contact' },
+  secondaryCta: { label: 'Book a discovery call',  href: '/contact#booking' },
+
+  problems: {
+    title: 'Sound familiar?',
+    subtitle: 'Pick the one closest to your situation. We\'ll start the conversation from there.',
+    items: [
+      { problem: 'Every release breaks something in production.',             service: 'qa-testing' },
+      { problem: 'Manual regression testing eats half of every sprint.',     service: 'automation-testing' },
+      { problem: 'You have a product to build and not enough engineers to build it.', service: 'software-development' },
+      { problem: 'You need to scale the team quickly without a long hiring cycle.',   service: 'outsourcing' },
+      { problem: 'Your AI feature gives answers no one can verify.',          service: 'ai-testing' },
+      { problem: 'Something isn\'t working and you\'re not sure where to start.',     service: 'not-sure' },
+    ],
+    linkLabel: 'Tell us about it',
+  },
+
+  nextSteps: {
+    title: 'What happens when you reach out',
+    steps: [
+      { number: '1', title: 'You describe the problem', description: 'A few sentences is enough. No brief, no formal RFP.' },
+      { number: '2', title: 'We reply within 1 business day', description: 'With follow-up questions from an engineer, not a sales script.' },
+      { number: '3', title: 'We talk it through', description: 'A free 30-minute call and an honest view of what we\'d do, even if that means we\'re not the right fit.' },
+    ],
+  },
+
+  closing: {
+    headline: 'Your project could be our next case study.',
+    subtext:  'Start with the problem. We\'ll take it from there.',
+    cta:      { label: 'Share your problem', href: '/contact' },
+  },
 }
 
 // ── PRIVACY POLICY ───────────────────────────────────────────────────────────

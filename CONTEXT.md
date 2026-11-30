@@ -35,7 +35,7 @@ app/                     # Next.js App Router pages
   page.tsx               # Home page
   about/page.tsx
   contact/page.tsx
-  case-studies/page.tsx  # Placeholder
+  case-studies/page.tsx  # Problem-led CTA page (no case studies yet)
   privacy-policy/page.tsx
   services/
     qa-testing/page.tsx

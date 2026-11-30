@@ -143,7 +143,7 @@ Without this, Audiris relies entirely on referrals and outbound sales, limiting 
 
 ### Out of Scope (v2+)
 - Blog / Resources section
-- Case studies (placeholder page only)
+- Case studies (v1 ships a Problems We Solve page instead; see `/problems-we-solve`)
 - Client portal
 - Live chat
 - Multi-language support

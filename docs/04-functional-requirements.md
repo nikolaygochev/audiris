@@ -12,7 +12,7 @@
 - Sticky positioned; remains visible on scroll
 - Background: white with `backdrop-blur-sm` on scroll (subtle frosted glass)
 - Left: Audiris logo SVG (links to `/`)
-- Centre (desktop): Services (dropdown), About, Case Studies, Contact
+- Centre (desktop): Services (dropdown), About, Problems We Solve, Contact
 - Right: "Get in touch" button (Emerald, links to `/contact`)
 - Mobile (< 768px): hamburger icon replaces centre links; tapping opens full-screen overlay nav
 - Active page: current nav item underlined with emerald colour
@@ -22,7 +22,7 @@
 - Four columns (desktop), stacked (mobile):
   - Column 1: Logo + tagline + short description (max 2 lines)
   - Column 2: Services links (all 4)
-  - Column 3: Company links (About, Case Studies, Contact, Privacy Policy)
+  - Column 3: Company links (About, Problems We Solve, Contact, Privacy Policy)
   - Column 4: Contact info (email, LinkedIn)
 - Bottom bar: copyright © Audiris {year}, privacy policy link
 - Background: Slate 900 (`#0F172A`), text: Slate 400
@@ -247,14 +247,26 @@ All four service pages share the same layout component with page-specific conten
 
 ---
 
-## 6. Case Studies Page (`/case-studies`)
+## 6. Problems We Solve Page (`/problems-we-solve`)
 
-### FR-CS01 — Placeholder State
-- Heading: "Case Studies"
-- Sub-heading: "Real results from real engagements — coming soon."
-- Body: 2–3 sentences explaining what will be published
-- CTA: "Tell us about your project" → `/contact`
-- Background: consistent with rest of site
+The page's only job is to get visitors to share their problem or project needs. It replaced the planned Case Studies placeholder; `/case-studies` permanently redirects here.
+
+### FR-PS01 — Hero
+- Eyebrow: "Problems we solve"
+- Heading: "Every case study starts with a problem." followed by "Tell us yours."
+- Body: 2–3 sentences inviting visitors to describe their problem, rough edges and all
+- Primary CTA: "Share your problem" → `/contact`
+- Secondary CTA: "Book a discovery call" → `/contact#booking`
+
+### FR-PS02 — Problem Cards ("Sound familiar?")
+- Six cards, each a common client problem phrased in the visitor's words
+- Each card links to `/contact?service=<id>` so the contact form opens with the matching service preselected (QA & Testing, Automation Testing, Software Development, Outsourcing, AI / LLM feature testing, Not sure yet)
+
+### FR-PS03 — What Happens Next
+- Three numbered steps: describe the problem → engineer replies within 1 business day → free 30-minute call
+
+### FR-PS04 — Closing CTA
+- Full-width brand-colour band: "Your project could be our next case study." with "Share your problem" → `/contact`
 
 ---
 

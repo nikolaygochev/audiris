@@ -38,8 +38,8 @@ audiris/
 │   │   ├── automation-testing/page.tsx
 │   │   ├── software-development/page.tsx
 │   │   └── outsourcing/page.tsx
-│   ├── case-studies/
-│   │   └── page.tsx                  # Placeholder
+│   ├── problems-we-solve/
+│   │   └── page.tsx                  # Problem cards → contact form (/case-studies redirects here)
 │   ├── contact/
 │   │   └── page.tsx
 │   ├── privacy-policy/

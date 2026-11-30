@@ -62,8 +62,8 @@ Audiris is a **statically generated, serverless web application** deployed on Ve
 │  │  │  └──────────┘  └──────────┘  └──────────┘  └──────────┘   │    │  │
 │  │  │                                                             │    │  │
 │  │  │  ┌──────────────┐  ┌──────────────┐  ┌─────────────────┐  │    │  │
-│  │  │  │ Case Studies │  │Privacy Policy│  │  sitemap.ts /   │  │    │  │
-│  │  │  │  (placeholder│  │  page.tsx    │  │  robots.ts      │  │    │  │
+│  │  │  │ Problems We  │  │Privacy Policy│  │  sitemap.ts /   │  │    │  │
+│  │  │  │ Solve page   │  │  page.tsx    │  │  robots.ts      │  │    │  │
 │  │  │  └──────────────┘  └──────────────┘  └─────────────────┘  │    │  │
 │  │  └─────────────────────────────────────────────────────────────┘    │  │
 │  │                                                                      │  │
@@ -161,7 +161,7 @@ app/
 │   ├── <BookingSection />  Calendly widget or fallback email           │
 │   └── <ContactInfo />     mailto, LinkedIn, response SLA              │
 │                                                                        │
-├── case-studies/page.tsx   Placeholder                                  │
+├── problems-we-solve/page.tsx  Problem cards → contact form             │
 ├── privacy-policy/page.tsx Static content                              │
 │                                                                        │
 ├── api/contact/route.ts    POST handler (see §3)                       │

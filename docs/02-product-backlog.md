@@ -30,7 +30,7 @@
 | E6 | Contact Page & Form | M | 8 | Ready |
 | E7 | SEO & Analytics | M | 5 | Ready |
 | E8 | Legal & Compliance | M | 3 | Ready |
-| E9 | Case Studies (placeholder) | C | 2 | Ready |
+| E9 | Problems We Solve | C | 2 | Done |
 | E10 | Blog / Resources | W | — | Backlog |
 
 ---
@@ -177,15 +177,19 @@ Applies to: `/services/qa-testing`, `/services/automation-testing`, `/services/s
 
 ---
 
-## E9 — Case Studies Placeholder
+## E9 — Problems We Solve
+
+Originally planned as a Case Studies placeholder. With no case studies to publish yet, the page was reworked to push visitors to share their problem or project needs.
 
 | ID | User Story | Priority | SP |
 |----|-----------|----------|-----|
-| US-901 | As a prospect, I want to see a case studies section so that I know Audiris has a plan to share proof of work | C | 2 |
+| US-901 | As a prospect, I want to recognise my own problem on the site so that I feel confident describing it to Audiris | C | 2 |
 
 **Definition of Done — E9:**
-- [ ] `/case-studies` page with "Coming soon" state and CTA
-- [ ] Linked from navbar and homepage
+- [x] `/problems-we-solve` page with problem cards that open the contact form with the matching service preselected
+- [x] "What happens when you reach out" steps and closing CTA
+- [x] Linked from navbar and footer
+- [x] `/case-studies` permanently redirects to `/problems-we-solve`
 
 ---
 
@@ -198,7 +202,7 @@ E1 (Brand & Design System) + E2 (Site Foundation) + E7 (SEO scaffolding) + E8 (L
 E3 (Home Page) + E6 (Contact Page)
 
 ### Sprint 3 — Service & About Pages (Week 5–6)
-E4 (Service Pages ×4) + E5 (About Page) + E9 (Case Studies placeholder)
+E4 (Service Pages ×4) + E5 (About Page) + E9 (Problems We Solve)
 
 ### Post-launch
 E10 (Blog), real testimonials, case studies content, CMS integration

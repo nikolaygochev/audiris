@@ -73,7 +73,7 @@ audiris.com/
 │
 ├── /about                      About Audiris
 │
-├── /case-studies               Case Studies (placeholder v1)
+├── /problems-we-solve          Problems We Solve (/case-studies redirects here)
 │
 ├── /contact                    Contact & Enquiry
 │
@@ -83,7 +83,7 @@ audiris.com/
 ### Navigation Structure
 
 **Primary navigation (desktop):**
-`Logo` | `Services ▾` | `About` | `Case Studies` | `Contact` | `[Get in touch]` *(CTA button)*
+`Logo` | `Services ▾` | `About` | `Problems We Solve` | `Contact` | `[Get in touch]` *(CTA button)*
 
 **Services dropdown:**
 - QA & Testing

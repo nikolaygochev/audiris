@@ -241,7 +241,7 @@
 **So that** I can efficiently discover and index all Audiris pages.
 
 **Acceptance Criteria:**
-- **Given** `audiris.com/sitemap.xml`, **when** accessed, **then** it lists all public pages (home, all service pages, about, contact, case-studies)
+- **Given** `audiris.com/sitemap.xml`, **when** accessed, **then** it lists all public pages (home, all service pages, about, contact, problems-we-solve)
 - **Given** `audiris.com/robots.txt`, **when** accessed, **then** it allows all crawlers and references the sitemap URL
 - **Given** the `/privacy-policy` page, **when** the robots.txt is checked, **then** it is not excluded from indexing
 

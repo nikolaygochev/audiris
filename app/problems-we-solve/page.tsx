@@ -4,39 +4,39 @@ import { ArrowRight } from 'lucide-react'
 import { buildMetadata }   from '@/lib/metadata'
 import { Button }          from '@/components/ui/Button'
 import { SectionHeading }  from '@/components/ui/SectionHeading'
-import { caseStudiesPage } from '@/lib/content'
+import { problemsPage } from '@/lib/content'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Case Studies',
+  title: 'Problems We Solve',
   description:
-    'Every Audiris case study starts with a client problem. Tell us what is going wrong or what you need to build, and an engineer will reply within 1 business day.',
-  path: '/case-studies',
+    'Releases that break, slow regression testing, missing engineers, unverifiable AI features. Tell Audiris what is going wrong or what you need to build, and an engineer will reply within 1 business day.',
+  path: '/problems-we-solve',
 })
 
-const { problems, nextSteps, closing } = caseStudiesPage
+const { problems, nextSteps, closing } = problemsPage
 
-export default function CaseStudiesPage() {
+export default function ProblemsWeSolvePage() {
   return (
     <>
       <section className="pt-14 pb-20 bg-field">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold uppercase tracking-[0.14em] text-iris-500">
-              {caseStudiesPage.eyebrow}
+              {problemsPage.eyebrow}
             </p>
             <h1 className="mt-4 font-display text-[2.75rem] sm:text-6xl font-semibold text-graphite tracking-[-0.03em] leading-[1.05]">
-              {caseStudiesPage.title}
+              {problemsPage.title}
             </h1>
             <p className="mt-4 font-display text-[2rem] sm:text-5xl font-semibold text-iris-500 tracking-[-0.03em] leading-[1.05]">
-              {caseStudiesPage.subtitle}
+              {problemsPage.subtitle}
             </p>
-            <p className="mt-8 text-lg text-dim leading-relaxed max-w-2xl">{caseStudiesPage.body}</p>
+            <p className="mt-8 text-lg text-dim leading-relaxed max-w-2xl">{problemsPage.body}</p>
             <div className="mt-10 flex flex-wrap gap-4">
-              <Button href={caseStudiesPage.primaryCta.href} size="lg">
-                {caseStudiesPage.primaryCta.label}
+              <Button href={problemsPage.primaryCta.href} size="lg">
+                {problemsPage.primaryCta.label}
               </Button>
-              <Button href={caseStudiesPage.secondaryCta.href} variant="outline" size="lg">
-                {caseStudiesPage.secondaryCta.label}
+              <Button href={problemsPage.secondaryCta.href} variant="outline" size="lg">
+                {problemsPage.secondaryCta.label}
               </Button>
             </div>
           </div>

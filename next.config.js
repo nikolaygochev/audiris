@@ -12,6 +12,10 @@ const nextConfig = {
   async headers() {
     return [{ source: '/(.*)', headers: securityHeaders }]
   },
+  async redirects() {
+    // The page was renamed from Case Studies; keep old links and search results working.
+    return [{ source: '/case-studies', destination: '/problems-we-solve', permanent: true }]
+  },
 }
 
 module.exports = nextConfig

@@ -83,7 +83,7 @@ audiris/
 │   │   ├── software-development/page.tsx
 │   │   └── outsourcing/page.tsx
 │   ├── contact/page.tsx
-│   ├── case-studies/page.tsx
+│   ├── problems-we-solve/page.tsx
 │   ├── privacy-policy/page.tsx
 │   ├── api/contact/route.ts # Serverless contact form handler
 │   ├── sitemap.ts

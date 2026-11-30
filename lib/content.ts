@@ -149,10 +149,10 @@ export const contactPage = {
   ],
 }
 
-// ── CASE STUDIES ─────────────────────────────────────────────────────────────
+// ── PROBLEMS WE SOLVE ─────────────────────────────────────────────────────────────
 
-export const caseStudiesPage = {
-  eyebrow: 'Case studies',
+export const problemsPage = {
+  eyebrow: 'Problems we solve',
   title: 'Every case study starts with a problem.',
   subtitle: 'Tell us yours.',
   body: 'The best work we do begins with a frank description of what\'s going wrong or what you need to build. Share it with us, rough edges and all. We\'ll come back with honest questions and a clear view of how we\'d approach it.',

@@ -5,7 +5,7 @@ import { serviceList } from '@/lib/services'
 
 const companyLinks = [
   { label: 'About',          href: '/about' },
-  { label: 'Case studies',   href: '/case-studies' },
+  { label: 'Problems we solve', href: '/problems-we-solve' },
   { label: 'Contact',        href: '/contact' },
   { label: 'Privacy policy', href: '/privacy-policy' },
 ]

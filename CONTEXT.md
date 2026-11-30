@@ -35,7 +35,7 @@ app/                     # Next.js App Router pages
   page.tsx               # Home page
   about/page.tsx
   contact/page.tsx
-  case-studies/page.tsx  # Problem-led CTA page (no case studies yet)
+  problems-we-solve/page.tsx  # Problem-led CTA page (/case-studies redirects here)
   privacy-policy/page.tsx
   services/
     qa-testing/page.tsx
@@ -89,7 +89,7 @@ docs/                    # Comprehensive docs (product vision → architecture)
 | `/services/automation-testing` | Automation service landing page |
 | `/services/software-development` | Dev service landing page |
 | `/services/outsourcing` | Outsourcing service landing page |
-| `/case-studies` | Placeholder (not yet built) |
+| `/problems-we-solve` | Problem cards that route visitors to the contact form (`/case-studies` redirects here) |
 | `/privacy-policy` | Legal |
 | `POST /api/contact` | Contact form submission handler |
 
@@ -142,7 +142,7 @@ Deploy: push to `main` → Vercel deploys automatically.
 
 ## What's Not Built Yet
 
-- Case studies content (`/case-studies` is a placeholder)
+- Case studies (no page yet; `/case-studies` currently redirects to `/problems-we-solve`)
 - Team bios (`components/about/Team.tsx` has placeholder text)
 - Blog / content marketing
 - CMS integration (all content is code)
